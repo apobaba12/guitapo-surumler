@@ -1,0 +1,9 @@
+{
+ "version": "0.3.46",
+ "apk": "https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/android/Guitapo-Android-0.3.46.apk",
+ "notes": [
+  "Yeni: Kariyer modu: Oyna'da 12 bölüm, her bölümde aşamalar ve yıldız hedefleri; yeni teknikler tanıtım kartıyla (animasyon + dinle)",
+  "Yeni: Bölüm 1 sonu şarkısı \"Sabah Işığı\" gerçek eşlikle (davul, bas, piyano, yaylılar)",
+  "Yeni: Ana menü Oyna / Öğren olarak düzenlendi; ilk kurulumda başlangıç seviyen belirleniyor"
+ ]
+}

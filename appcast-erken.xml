@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Guitapo</title>
+    <item>
+      <title>Guitapo 0.20.41</title>
+      <pubDate>Sat, 05 Dec 2026 11:41:09 GMT</pubDate>
+      <description><![CDATA[<h3>Guitapo 0.20.41</h3><ul><li>Yeni: Kariyer modu: Oyna&#x27;da 12 bölüm, her bölümde aşamalar ve yıldız hedefleri; yeni teknikler tanıtım kartıyla (animasyon + dinle)</li><li>Yeni: Bölüm 1 sonu şarkısı &quot;Sabah Işığı&quot; gerçek eşlikle (davul, bas, piyano, yaylılar)</li><li>Yeni: Ana menü Oyna / Öğren olarak düzenlendi; ilk kurulumda başlangıç seviyen belirleniyor</li><li>Yeni: Önce izle ve örneklerde gerçek gitar sesi; metronomda gerçek davul sesi</li><li>Yeni: Ayarlar&#x27;da Gecikme ayarı sekmesi; ölçmediysen cihazına göre hazır değer kullanılır</li><li>Yeni: Kayıtlarım&#x27;dan kaydı dışa aktar (aralık seç, kanallar, ton, WAV)</li><li>Yeni: Oyun ekranı yenilendi: çalarken arayüz söner, vuruşta ışık dalgası, daha gerçekçi sanal el ve akor geçişleri</li><li>Yeni: Görünüm oyunun içinde: gitarı oklarla seç, sap panelindeki simgelerle el ayarları, Atmosfer düğmesi</li><li>Değişti: Kayıt tek düğmede (● Kayıt + Kayıtlarım)</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/Guitapo-Kurulum-0.20.41.exe"
+                 sparkle:version="0.20.41"
+                 sparkle:os="windows-x64"
+                 sparkle:installerArguments="/SILENT /SP- /SUPPRESSMSGBOXES /NORESTART"
+                 sparkle:edSignature="m5n0JFjautn4CYDm6EaVR54zKuANQMGH54t/YsULHANBXcZUVf256cB8vQaMEcuqmk+oQ4CGHDbQCOd9VNKiDg=="
+                 length="48465671"
+                 type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
