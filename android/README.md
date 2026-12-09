@@ -1,0 +1,150 @@
+# Guitapo Android (deneme)
+
+Son sürüm: **0.3.48**
+
+Telefonda indir: https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/android/Guitapo-Android-0.3.48.apk
+
+Kurulum: dosyaya dokun; Android "bilinmeyen uygulamaları yükle" izni isterse ver.
+
+## Bu sürümde
+
+- Yeni: Tonu eşleştir artık Guitapo'nun yeni amfi / pedal kütüphanesiyle kuruyor (amfiyi tanıyor, delay / reverb ayarını hedef sese göre yapıyor, sonuçta kurulan cihazları gösteriyor); Kariyer Bölüm 2 sonu şarkısı Kuzey Yolu
+- 
+- Kariyer: aşamayı geçince sonuç ekranında 'Sonraki aşama' düğmesi
+- Ses kartı yazıları genelleştirildi
+- 
+- Yeni: Kariyer modu: Oyna'da 12 bölüm, her bölümde aşamalar ve yıldız hedefleri; yeni teknikler tanıtım kartıyla (animasyon + dinle)
+- Yeni: Bölüm 1 sonu şarkısı "Sabah Işığı" gerçek eşlikle (davul, bas, piyano, yaylılar)
+- Yeni: Ana menü Oyna / Öğren olarak düzenlendi; ilk kurulumda başlangıç seviyen belirleniyor
+- 
+- Yeni: Araçlar → Akor çıkar — şarkıdan akorları bulur, oyunda akor şemaları şarkıyla birlikte akar (sıradaki akor önceden görünür)
+- Yeni: Oyunda bölüm çubuğuna tıklayınca şarkı o saniyeye geçer
+- 
+- Yeni: Tab oluştur'da deneme motoru Guitapo v3 — teli ve perdeyi kendisi bulur; Basic Pitch ile karşılaştırmak için Motor seçiminden açılır
+- 
+- Yeni: Bilgi → Eğitim kaydı. Kendi gitarınla kısa adımlar çalarak sesten tab çıkaran yapay zekânın gelişmesine yardım edebilirsin (temiz ses, istediğin gün istediğin kadar).
+- İyileştirme: Mikrofonla çalarken hakem tek notaları ve akorları daha doğru tanıyor.
+- Kolaylık: Kalibrasyon ve eğitim kaydı adımlarında hız seçici artık ekranda.
+- 
+- Yeni (deneme): Ayarlar → Yapay zekâ hakemi: 'Karar verir' seçilirse yapay zekâ, ses kartıyla çalınan notalarda hakemin kaçtı / yanlış kararlarını kontrol eder; haksız 'Kaçtı' büyük ölçüde azalır. Varsayılan kapalı
+- Düzeltme: zayıf ekran kartlarında menüler ve Çalma şekli kartı açıkken kasma giderildi (Düşük görüntü kalitesinde arka plan bulanıklığı kapalı)
+- 
+- Yeni (deneme): Ayarlarda 'Yapay zekâ hakemi' — açınca bir yapay zekâ modeli çalarken notalarını arka planda dinler ve kaydeder; puanı etkilemez, varsayılan kapalı
+- 
+- Yeni: kalibrasyon kitinde isteğe bağlı 6 ek adım
+- 
+- Hakem: hızlı chug ve tremoloda kaçan vuruşlar büyük ölçüde düzeldi (vuruş algılama tempoya uyum sağlıyor)
+- Hakem: hızlı pasajda notalar doğru vuruşla eşleşiyor; temiz çalınıp perdesi okunamayan nota artık Yanlış sayılmıyor
+- Hakem altyapısı: ses kartı / mikrofon ve tek nota / akor için ayrı ayar profilleri
+- 
+- Yeni: Kalibrasyon kaydına 13. adım 'Akor geçişleri' (açık akorlar, power chord, barre, oktav yürüyüşü)
+- Yeni: Ana menüde müzik aç / kapat düğmesi
+- Yeni: Yarıda bırakılan deneme de puanlanıp geçmişe yazılır
+- 
+- Yeni: Aynı akoru üst üste çalınca her vuruş pena sesinden tanınıyor (Ayarlar → Ses → Vuruş algılama; istersen Eski'ye dönebilirsin)
+- Düzeltme: Doğru çalınan Em ve G akorları bazen yanlış sayılıyordu
+- 
+- Yeni: oyunda akor adı şeridin solunda büyük ve renkli (Türkçe adıyla)
+- Yeni: Ayarlar → Görüntü kalitesi (Otomatik / Yüksek / Orta / Düşük)
+- Yeni: Kalibrasyon kaydında 'Aynı akor üst üste' adımı
+- 
+- Düzeltme: Tek cihazda yanlış "Başka bir cihazında yeni ilerleme var" uyarısı
+- 
+- Yeni: Eğitmen kodu (pilot) ve eğitmen paneli
+- 
+- Yeni: Freestyle kaydında amfi tonu; tarz akor dizisine uyar
+- Düzeltme: sonuç kartı alçak ekranda tam görünür; telefonda sekmeler ve gam adı
+- 
+- Yeni: Freestyle çal'da Kaydet (arka plan müziğiyle birlikte, WAV)
+- Düzeltme: kırmızı uyarı düğmesi ekranı kaydırmıyor
+- 
+- Düzeltme: Rozetler penceresi daha hafif
+- Takılmalar kaydediliyor (sorunları daha hızlı bulmak için)
+- 
+- Yeni: Profilde rozet vitrini (en çok 6 rozet seç, sergile)
+- Menüler daha okunur; telefonda egzersiz sekmeleri tek satır
+- Ayarlar sadeleşti; Öğren ekranında Egzersiz / Isınma kısayolları
+- 
+- Yeni: 5 özgün gitar modeli (Kor, Lavanta, Gece, Derin, Eski Dost); Ayarlar → Görünüm → Gitar modeli
+- Menü arka planı daha akıcı
+- 
+- Yeni: Araçlar → Freestyle çal. Gama uygun eşlikle doğaçlama, klavyede gam işaretli, tempo serbest
+- Gam dışı nota çalınca kırmızı uyarı (kapatılabilir)
+- 
+- Düzeltme: yanlışlıkla çıkan "Başka bir cihazında yeni ilerleme var" uyarısı ve iki kez sayılan çalışma süresi
+- 
+- Rozetler, unvanlar ve profil simgeleri yeni madalya tarzında; ikonlar yenilendi
+- Elektro temasında yeni headless gitar (parlak lak, metal altın, ahşap klavye)
+- 
+- Guitapo hesabı (isteğe bağlı): ilerlemen ve tercihlerin bilgisayarınla telefonun arasında eşitlenir
+- İlk kurulum ekranı; ekran geçişleri kaymadan açılıyor
+- 
+- Oyun ekranında ⏺ Kayıt düğmesi; kartta metronom sesi (Tık / Davul)
+- Düzeltme: "⚙ Ses ve görünüm" menüsü ve Görünüm paneli açılıyor
+- Unvan sınavı 9 (Virtüöz) baştan yazıldı (neoklasik, 200 BPM final)
+- "Neler gönderilir?" gizlilik penceresi; kurulum kimliğin Bilgi → Sorun bildir'de görünür
+- Yeni tema: Aydınlık (Ayarlar → Görüntü → Tema); yeni headless gitar
+- Uygulama çökerse, hata raporuna izin verdiysen bir sonraki açılışta kısa bir teknik kayıt gönderilir
+- Bilgi → 📜 Üçüncü taraf lisansları
+- Yeni görünüm: 4 tema (Ayarlar → Görüntü → Tema): Gece neonu, Amfi, Canlı mor, Klasik
+- Oyun ekranı sadeleşti: "Nasıl çalmak istersin?" kartı; ayarlar tek "⚙ Ayarlar" menüsünde
+- Yeni akort ekranı (gitar başı ve burgular); en ince tel küçük "e"; başka alıştırmaya geçince eski sonuç ekranı görünmüyor
+- 
+- Telefonda görünen değişiklik yok (yenilik bilgisayar sürümünde: Tonu eşleştir dinamik eşleştirme)
+- 
+- Sanal el daha gerçekçi: parmaklar kemer yaparak tele iner, avuç sapın arkasında kalır; parmaklar iç içe ve sapın içine girmez
+- Açık akorlarda (La, Re, Sol…) alışılmış parmak numaraları gösterilir
+- 
+- Yeni: Bilgi → "🎙 Kalibrasyon kaydı": 11 kısa adımı çal, kayıtlarını geliştiriciye hazırla; oyun notaları ve akorları mikrofonda daha doğru duysun diye
+- "Paketi kaydet" kayıtları telefonun İndirilenler / Guitapo klasörüne yazar; internete hiçbir şey gitmez
+- 
+- Telefonda görünen değişiklik yok (yenilik bilgisayar sürümünde: Guitapo Amfi'ye gerçek kabinler)
+- 
+- Telefonda görünen değişiklik yok (yenilik bilgisayar sürümünde: Tonu eşleştir)
+- 
+- Bilgi → "Erken sürümleri al": yeni sürümleri herkesten önce alın
+- 
+- Rozetler 87'ye çıktı: yeni Elmas kademesi ve yeni rozet grupları (Azim, Uzun seans, Adım adım...)
+- Rozet kartlarında bronz, gümüş, altın, elmas simgeleri
+- 
+- Oyun içi Görünüm penceresinde "Çalan el" seçeneği (solak / sağ el)
+- 
+- Sanal el parmakları doğru tele tam zamanında basar
+- Hata raporları (izinle): hata olursa kısa teknik kayıt geliştiriciye gider; Sorun bildir'de Gönder düğmesi
+- 
+- Solak mod: Ayarlar → Çalan el (sap, el ve şerit aynalanır)
+- Sanal el gerçek gitardaki gibi sapın arkasından gelir; bilek tellere göre hareket eder
+- 
+- Sap görünümü gerçek gitar gibi: ahşap klavye, gövdeye doğru daralan perdeler, ince teller, gitar başı
+- Sanal el artık gerçek bir el modeli (ten rengi; Şeffaf / Belirgin)
+- Picking egzersizlerinde pena yönü okları (↓ ↑)
+- Adım adım öğrenme: hız kendiliğinden artar (Hedef hız), metronom adımlarında şarkı sesi
+- Perde numaraları uzaktan beri ekranda; biraz yüksekte durur, yaklaştıkça yavaşça notaya iner
+- Tempo / ölçü değişiminden önce uyarı; Guitar Pro dosyasında yazılıysa pena yönü okları (↓ ↑)
+- Stüdyo: bas notalarını elle düzenleme (bas ızgarası)
+- Nota ekle, sil, uzat, kaydır; ölçü kopyala / yapıştır
+- Perde numaraları sık notalarda okunaklı; art arda notalarda ortaya doğru kayar
+- Nota hızı ayarı (Hızlı / Normal); teller artık notaların önüne geçmiyor
+- Sorun bildir: Bilgi ekranında tek tıkla sorun raporu (Kopyala / Dosya olarak kaydet)
+- Eğitim paketleri: birçok egzersizi tek dosyadan ekle; yapay zekâ istek metni ve kalıp üretici
+- Perde numaraları daha okunaklı; Ayarlar'da Normal / Büyük seçimi
+- Oyun ekranında bölüm çubuğu ve zor bölüm uyarısı; "İyi" isabetlerde erken / geç yönü
+- Düzeltme: ayar kaydı bozulursa uygulama açılmıyordu; gitar modelindeki marka benzeri süs kaldırıldı
+- Sap görünümünde parmak numaraları ve 3B modelde hareket eden sanal el; günün ve haftanın meydan okuması
+- Gelişim ekranı: günlük hedef, Bugünün planı, kendi listeler; 179 egzersiz (yeni: Arpej, Rifler, Solo cümleleri)
+- Oyun sesleri ve bölüm sonu kutlaması; mikrofonda akorlar daha hoşgörülü
+- 
+- Stüdyo: gerçek bas (parmakla / penayla), gerçek davul seti ve piyano sesleri; uygulamayla gelir, internet gerekmez
+- Stüdyo: davulda Set → Sentez ile eski sese dönülebilir
+- 
+- Yeni: uygulama içinden güncelleme. Günde bir kez yeni sürüme bakar (Bilgi → Güncellemeleri denetle ile de); İndir ve kur ile kendisi indirir, Android bir kez onay ister
+- Bu sürümü son kez elle kur; sonraki sürümler uygulamanın içinden gelir
+- 
+- Yeni görünüm: ayarlar, bilgi, profil, stüdyo ve oyun panelleri stüdyo cihazı paneli gibi; oyunda Çalışma paneli sekmeli
+- Stüdyo: klavye kanalı, ikinci gitar armonisi, yerleşik efektler; yeni menü ve kutucuk tasarımı
+- Ayarlar → Görüntü → 3D çözünürlüğü (telefon ısınırsa düşür)
+- Düzeltme: telefonda uygulama dosyaları bulunamıyordu (boş ekran); paket yeniden düzenlendi
+- Şarkı yaz ve Stüdyo telefonda: kayıt + canlı tab, tab düzenleyici, çok kanallı düzenleme, davul adım ızgarası ve bas
+- İlk Android denemesi: uygulamanın ekranları telefonda (yatay), telefon mikrofonu ya da USB ses kartıyla çalma
+- Telefona göre küçük ekran düzeni; dosya kaydetme İndirilenler/Guitapo klasörüne
+- Amfi simülasyonu, eklentiler ve şarkıyı parçalara ayırma bu denemede yok

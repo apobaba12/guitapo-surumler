@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Guitapo</title>
+    <item>
+      <title>Guitapo 0.20.33</title>
+      <pubDate>Sat, 28 Nov 2026 21:33:31 GMT</pubDate>
+      <description><![CDATA[<h3>Guitapo 0.20.33</h3><ul><li>Yeni: Kalibrasyon kaydına 13. adım &#x27;Akor geçişleri&#x27; (açık akorlar, power chord, barre, oktav yürüyüşü)</li><li>Yeni: Ana menüde müzik aç / kapat düğmesi</li><li>Yeni: Yarıda bırakılan deneme de puanlanıp geçmişe yazılır</li><li>Düzeltme: Yazı boyutu büyükken imleç kayıyordu</li><li>Düzeltme: Şarkı başlamadan çalım parçası düğmesine basınca hata çıkıyordu</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/Guitapo-Kurulum-0.20.33.exe"
+                 sparkle:version="0.20.33"
+                 sparkle:os="windows-x64"
+                 sparkle:installerArguments="/SILENT /SP- /SUPPRESSMSGBOXES /NORESTART"
+                 sparkle:edSignature="GKbFaKPb4BmkB5QklWizkmEiavFgh7QGBYrjiF+6p7mcPR0ZnXNd6r0lc90v3Rpo8sRqP5VcNQxBJike6dtLAw=="
+                 length="29692479"
+                 type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>

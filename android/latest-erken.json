@@ -1,0 +1,7 @@
+{
+ "version": "0.3.48",
+ "apk": "https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/android/Guitapo-Android-0.3.48.apk",
+ "notes": [
+  "Yeni: Tonu eşleştir artık Guitapo'nun yeni amfi / pedal kütüphanesiyle kuruyor (amfiyi tanıyor, delay / reverb ayarını hedef sese göre yapıyor, sonuçta kurulan cihazları gösteriyor); Kariyer Bölüm 2 sonu şarkısı Kuzey Yolu"
+ ]
+}

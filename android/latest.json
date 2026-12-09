@@ -1,0 +1,9 @@
+{
+ "version": "0.3.38",
+ "apk": "https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/android/Guitapo-Android-0.3.38.apk",
+ "notes": [
+  "Yeni: Kalibrasyon kaydına 13. adım 'Akor geçişleri' (açık akorlar, power chord, barre, oktav yürüyüşü)",
+  "Yeni: Ana menüde müzik aç / kapat düğmesi",
+  "Yeni: Yarıda bırakılan deneme de puanlanıp geçmişe yazılır"
+ ]
+}
