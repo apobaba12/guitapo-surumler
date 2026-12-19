@@ -1,0 +1,9 @@
+{
+ "version": "0.3.53",
+ "apk": "https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/android/Guitapo-Android-0.3.53.apk",
+ "notes": [
+  "Yeni: Alttaki sap paneli artık gerçek bir gitar sapı gibi: teller klavyeye gölge düşürüyor, gül ağacı klavye, sıcak ışık, sedef perde noktaları, yuvarlatılmış perde teli uçları.",
+  "Yeni: Çalınan tel bir an titriyor.",
+  "Değişiklik: Eli izleyen sap kamerası daha düzgün ve öngörülebilir kayıyor."
+ ]
+}

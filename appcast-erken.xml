@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Guitapo</title>
+    <item>
+      <title>Guitapo 0.20.48</title>
+      <pubDate>Sat, 19 Dec 2026 07:38:58 GMT</pubDate>
+      <description><![CDATA[<h3>Guitapo 0.20.48</h3><ul><li>Yeni: Alttaki sap paneli artık gerçek bir gitar sapı gibi: teller klavyeye gölge düşürüyor, gül ağacı klavye, sıcak ışık, sedef perde noktaları, yuvarlatılmış perde teli uçları.</li><li>Yeni: Çalınan tel bir an titriyor.</li><li>Değişiklik: Eli izleyen sap kamerası daha düzgün ve öngörülebilir kayıyor.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/Guitapo-Kurulum-0.20.48.exe"
+                 sparkle:version="0.20.48"
+                 sparkle:os="windows-x64"
+                 sparkle:installerArguments="/SILENT /SP- /SUPPRESSMSGBOXES /NORESTART"
+                 sparkle:edSignature="k3uPXDDuG2F8n/EmyuzwT4L8fSAhkO78HvvA6NbBtyrZGUETy5s2lXwSzT2Nd4wRezHolKGJeJH1D8ThyDCgAA=="
+                 length="51305994"
+                 type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
