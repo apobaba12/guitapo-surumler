@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Guitapo</title>
+    <item>
+      <title>Guitapo 0.20.55</title>
+      <pubDate>Wed, 23 Dec 2026 20:27:14 GMT</pubDate>
+      <description><![CDATA[<h3>Guitapo 0.20.55</h3><ul><li>Yeni: Oyun ekranı sadeleşti. Bütün araçlar solda, yazılı tek şeritte: Çalışma, Şarkı sesi, Amfi / ton, Ses düzeyi, Görünüm, Kayıtlarım</li><li>Yeni: Üstteki bölüm çubuğu kalınlaştı; tıklayarak ya da sürükleyerek şarkının istediğin yerine geçebilirsin, çalarken de</li><li>Yeni: Başlangıç kartı artık kaybolmuyor, küçülüp altta duruyor. Şarkı adına basınca şarkı seçimi, bilgi ve notlar açılıyor</li><li>Yeni: Üstte &#x27;Gitarın duyuluyor&#x27; göstergesi</li><li>Düzeltme: &#x27;Adım adım öğren&#x27;den sonra &#x27;Çal&#x27; şarkının yalnız ilk bölümünü çalıyordu</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/Guitapo-Kurulum-0.20.55.exe"
+                 sparkle:version="0.20.55"
+                 sparkle:os="windows-x64"
+                 sparkle:installerArguments="/SILENT /SP- /SUPPRESSMSGBOXES /NORESTART"
+                 sparkle:edSignature="/qFiQ6E3BHpTjkGWh7ClGFvmefdf41/ZGQEO2LmYThwqMCF/wxKFKA+6Osmbdl2Pi2GJIUsit/USdpU06xVaCA=="
+                 length="70346578"
+                 type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>

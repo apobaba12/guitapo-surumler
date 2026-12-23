@@ -1,0 +1,9 @@
+{
+ "version": "0.3.60",
+ "apk": "https://raw.githubusercontent.com/apobaba12/guitapo-surumler/main/android/Guitapo-Android-0.3.60.apk",
+ "notes": [
+  "Yeni: Oyun ekranı sadeleşti. Bütün araçlar solda, yazılı tek şeritte: Çalışma, Şarkı sesi, Amfi / ton, Ses düzeyi, Görünüm, Kayıtlarım",
+  "Yeni: Üstteki bölüm çubuğu kalınlaştı; tıklayarak ya da sürükleyerek şarkının istediğin yerine geçebilirsin, çalarken de",
+  "Yeni: Başlangıç kartı artık kaybolmuyor, küçülüp altta duruyor. Şarkı adına basınca şarkı seçimi, bilgi ve notlar açılıyor"
+ ]
+}
